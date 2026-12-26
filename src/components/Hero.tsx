@@ -47,17 +47,17 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen scroll-mt-28 flex-col items-center justify-center px-6 pt-20 text-white"
+      className="relative flex min-h-screen scroll-mt-2 flex-col items-center justify-center px-6 pt-20 text-stone-900"
     >
       <p className="text-center text-3xl font-semibold leading-tight">
-        <span className="text-[#a1a1a1]">
+        <span className="text-stone-500">
           Hey, I'm <br />{" "}
-          <span className="text-5xl text-white md:text-7xl">
+          <span className="text-5xl text-stone-900 md:text-7xl">
             Ilchenko Denys
           </span>
         </span>{" "}
         <br />{" "}
-        <span className="text-4xl text-[#b90000] md:text-6xl">
+        <span className="text-4xl text-sky-800 md:text-6xl">
           {displayed}
           <span className="animate-pulse">|</span>
         </span>
@@ -66,13 +66,13 @@ export default function Hero() {
       <div className="mt-10 flex flex-wrap justify-center gap-4">
         <a
           href="#projects"
-          className="rounded-xl border border-[#b50000] bg-[#8f000052] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#b90000]"
+          className="rounded-xl border border-sky-800 bg-sky-800 px-6 py-3 text-sm font-semibold text-white transition hover:bg-sky-900"
         >
           View projects
         </a>
         <a
           href="#contact"
-          className="rounded-xl border border-white/15 bg-black/40 px-6 py-3 text-sm font-semibold text-white/80 transition hover:text-white"
+          className="rounded-xl border border-stone-300 bg-white/80 px-6 py-3 text-sm font-semibold text-stone-700 transition hover:border-sky-300 hover:text-sky-800"
         >
           Contact me
         </a>

@@ -27,11 +27,11 @@ export function ConstellationBackground({
   children,
   count = 80,
   connectionDistance = 150,
-  nodeColor = "rgba(185, 0, 0, 1)",
-  lineColor = "rgba(185, 0, 0, 0.7)",
+  nodeColor = "rgba(0, 145, 255, 0.98)",
+  lineColor = "rgba(14, 165, 233, 0.25)",
   nodeSize = 3,
   mouseRadius = 100,
-  glow = true,
+  glow = false,
 }: ConstellationBackgroundProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -149,13 +149,13 @@ export function ConstellationBackground({
             0,
             node.x,
             node.y,
-            node.radius * 4,
+            node.radius * 2.5,
           );
-          gradient.addColorStop(0, nodeColor.replace("1)", "0.3)"));
+          gradient.addColorStop(0, "rgba(0, 145, 255, 0.48)");
           gradient.addColorStop(1, "transparent");
           ctx.fillStyle = gradient;
           ctx.beginPath();
-          ctx.arc(node.x, node.y, node.radius * 4, 0, Math.PI * 2);
+          ctx.arc(node.x, node.y, node.radius * 2.5, 0, Math.PI * 2);
           ctx.fill();
         }
 
@@ -189,7 +189,7 @@ export function ConstellationBackground({
   return (
     <div
       ref={containerRef}
-      className={`fixed inset-0 -z-10 overflow-hidden bg-black ${className ?? ""}`}
+      className={`fixed inset-0 -z-10 overflow-hidden bg-[#f7f5f2] ${className ?? ""}`}
     >
       <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
 
@@ -197,7 +197,7 @@ export function ConstellationBackground({
         className="pointer-events-none absolute inset-0 opacity-40"
         style={{
           background:
-            "radial-gradient(ellipse at 50% 50%, rgba(185, 0, 0, 0.10) 0%, transparent 60%)",
+            "radial-gradient(ellipse at 50% 50%, rgba(2, 132, 199, 0.055) 0%, transparent 60%)",
         }}
       />
 
@@ -205,7 +205,7 @@ export function ConstellationBackground({
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse at center, transparent 0%, transparent 50%, rgba(0,0,0,0.85) 100%)",
+            "radial-gradient(ellipse at center, transparent 0%, transparent 58%, rgba(247,245,242,0.5) 100%)",
         }}
       />
 

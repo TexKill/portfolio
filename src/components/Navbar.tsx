@@ -46,21 +46,30 @@ export default function Navbar() {
 
   useEffect(() => {
     if (!navRef.current) return;
-    const activeEl = navRef.current.querySelector<HTMLElement>(
-      "[data-active='true']",
-    );
-    if (!activeEl) return;
-    setIndicatorStyle({
-      left: activeEl.offsetLeft,
-      width: activeEl.offsetWidth,
-    });
+    const nav = navRef.current;
+
+    const updateIndicator = () => {
+      const activeEl = nav.querySelector<HTMLElement>("[data-active='true']");
+      if (!activeEl) return;
+
+      const navRect = nav.getBoundingClientRect();
+      const activeRect = activeEl.getBoundingClientRect();
+      setIndicatorStyle({
+        left: activeRect.left - navRect.left,
+        width: activeRect.width,
+      });
+    };
+
+    updateIndicator();
+    window.addEventListener("resize", updateIndicator);
+    return () => window.removeEventListener("resize", updateIndicator);
   }, [active]);
 
   return (
     <nav className="fixed top-4 left-0 right-0 z-50 flex justify-center">
       <div
-        className={`flex items-center justify-between gap-8 border border-white/10 rounded-2xl px-6 py-4 transition-all duration-300 ${
-          scrolled ? "bg-[#0000]/90 backdrop-blur-md" : "bg-[#000000c0]"
+        className={`flex items-center justify-between gap-8 border border-stone-200 rounded-2xl px-6 py-4 transition-all duration-300 ${
+          scrolled ? "bg-white/90 backdrop-blur-md" : "bg-white/85"
         }`}
       >
         <a className="text-xl font-black" href="#">
@@ -69,7 +78,7 @@ export default function Navbar() {
 
         <ul ref={navRef} className="flex items-center gap-3 relative">
           <div
-            className="absolute h-full bg-[#8f000052] border border-[#b50000] rounded-xl  py-4 transition-all duration-300 ease-in-out"
+            className="absolute h-full bg-sky-800 border border-sky-800 rounded-xl py-4 transition-all duration-300 ease-in-out"
             style={{ left: indicatorStyle.left, width: indicatorStyle.width }}
           />
 
@@ -82,7 +91,7 @@ export default function Navbar() {
                 className={`relative z-10 px-4 py-1.5 rounded-full text-2 transition-colors duration-300 ${
                   active === link.label
                     ? "text-white"
-                    : "text-white/70 hover:text-white/90 hover:bold"
+                    : "text-stone-600 hover:text-stone-900 hover:font-bold"
                 }`}
               >
                 {link.label}

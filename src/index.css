@@ -7,10 +7,26 @@
 
 body {
   font-family: var(--font-mono);
-  background-color: #0a0a0a;
-  color: #e8e4dc;
+  min-width: 320px;
+  background-color: #f7f5f2;
+  color: #242326;
+  background-image:
+    radial-gradient(ellipse at 12% 8%, rgba(2, 132, 199, 0.045), transparent 34%),
+    radial-gradient(ellipse at 88% 36%, rgba(2, 132, 199, 0.035), transparent 30%);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+::selection {
+  color: #fff;
+  background: #075985;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #0369a1;
+  outline-offset: 4px;
 }

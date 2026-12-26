@@ -6,10 +6,10 @@ const highlights = [
 
 export default function About() {
   return (
-    <section id="about" className="scroll-mt-28 px-6 py-24 text-white">
+    <section id="about" className="scroll-mt-2 px-6 py-24 text-stone-900">
       <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-[0.9fr_1.1fr] md:items-center">
         <div>
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#b90000]">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-sky-800">
             About
           </p>
           <h2 className="text-4xl font-black leading-tight md:text-5xl">
@@ -17,8 +17,8 @@ export default function About() {
           </h2>
         </div>
 
-        <div className="rounded-2xl border border-white/10 bg-black/55 p-6 backdrop-blur-md">
-          <p className="text-lg leading-8 text-white/75">
+        <div className="rounded-2xl border border-stone-200 bg-white/85 p-6 backdrop-blur-md">
+          <p className="text-lg leading-8 text-stone-600">
             I'm Denys Ilchenko, a computer engineering graduated student and
             frontend developer. I like turning ideas into sharp, reliable
             interfaces: clear layout, strong visual rhythm, and code that stays
@@ -29,10 +29,10 @@ export default function About() {
             {highlights.map((item) => (
               <div
                 key={item}
-                className="flex gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4"
+                className="flex gap-4 rounded-xl border border-stone-200 bg-stone-50 p-4"
               >
-                <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#b90000] shadow-[0_0_18px_rgba(185,0,0,0.9)]" />
-                <p className="text-white/75">{item}</p>
+                <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-sky-700 shadow-[0_0_12px_rgba(2,132,199,0.28)]" />
+                <p className="text-stone-600">{item}</p>
               </div>
             ))}
           </div>

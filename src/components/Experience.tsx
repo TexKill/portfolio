@@ -19,9 +19,9 @@ const experience = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="scroll-mt-28 px-6 py-24 text-white">
+    <section id="experience" className="scroll-mt-2 px-6 py-24 text-stone-900">
       <div className="mx-auto max-w-6xl">
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#b90000]">
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-sky-800">
           Experience
         </p>
         <h2 className="text-4xl font-black md:text-5xl">Work history</h2>
@@ -30,22 +30,22 @@ export default function Experience() {
           {experience.map((job) => (
             <article
               key={`${job.company}-${job.period}`}
-              className="rounded-2xl border border-white/10 bg-black/55 p-6 backdrop-blur-md md:p-8"
+              className="rounded-2xl border border-stone-200 bg-white/85 p-6 backdrop-blur-md md:p-8"
             >
               <div className="min-w-0">
                 <div className="flex flex-col justify-between gap-3 md:flex-row md:items-start">
                   <div>
                     <h3 className="text-2xl font-bold">{job.role}</h3>
-                    <p className="mt-1 text-white/70">
+                    <p className="mt-1 text-stone-600">
                       {job.company} / {job.type}
                     </p>
-                    <p className="mt-2 text-sm text-white/45">
+                    <p className="mt-2 text-sm text-stone-500">
                       {job.period} / {job.location}
                     </p>
                   </div>
                 </div>
 
-                <ul className="mt-6 grid gap-3 text-white/70">
+                <ul className="mt-6 grid gap-3 text-stone-600">
                   {job.bullets.map((bullet) => (
                     <li key={bullet} className="flex gap-3 leading-7">
                       <span

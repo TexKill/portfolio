@@ -13,152 +13,152 @@ const skills: Skill[] = [
   {
     name: "React.js",
     color: "#61DAFB",
-    bg: "rgba(97, 218, 251, 0.12)",
+    bg: "rgba(97, 218, 251, 0.25)",
     iconUrl: iconUrl("react", "#61DAFB"),
   },
   {
     name: "Next.js",
-    color: "#FFFFFF",
-    bg: "rgba(255, 255, 255, 0.09)",
-    iconUrl: iconUrl("nextdotjs", "#FFFFFF"),
+    color: "#292524",
+    bg: "rgba(68, 64, 60, 0.16)",
+    iconUrl: iconUrl("nextdotjs", "#292524"),
   },
   {
     name: "TypeScript",
     color: "#3178C6",
-    bg: "rgba(49, 120, 198, 0.16)",
+    bg: "rgba(49, 120, 198, 0.28)",
     iconUrl: iconUrl("typescript", "#3178C6"),
   },
   {
     name: "JavaScript",
     color: "#F7DF1E",
-    bg: "rgba(247, 223, 30, 0.15)",
+    bg: "rgba(247, 223, 30, 0.27)",
     iconUrl: iconUrl("javascript", "#F7DF1E"),
   },
   {
     name: "Redux Toolkit",
     color: "#764ABC",
-    bg: "rgba(118, 74, 188, 0.16)",
+    bg: "rgba(118, 74, 188, 0.28)",
     iconUrl: iconUrl("redux", "#764ABC"),
   },
   {
     name: "Zustand",
     color: "#D6B58C",
-    bg: "rgba(214, 181, 140, 0.14)",
+    bg: "rgba(214, 181, 140, 0.26)",
     icon: "zustand",
   },
   {
     name: "REST APIs",
     color: "#00D4FF",
-    bg: "rgba(0, 212, 255, 0.12)",
+    bg: "rgba(0, 212, 255, 0.25)",
     icon: "api",
   },
   {
     name: "Axios",
     color: "#5A29E4",
-    bg: "rgba(90, 41, 228, 0.16)",
+    bg: "rgba(90, 41, 228, 0.28)",
     iconUrl: iconUrl("axios", "#5A29E4"),
   },
   {
     name: "Tailwind CSS",
     color: "#38BDF8",
-    bg: "rgba(56, 189, 248, 0.14)",
+    bg: "rgba(56, 189, 248, 0.26)",
     iconUrl: iconUrl("tailwindcss", "#38BDF8"),
   },
   {
     name: "SCSS",
     color: "#CC6699",
-    bg: "rgba(204, 102, 153, 0.15)",
+    bg: "rgba(204, 102, 153, 0.27)",
     iconUrl: iconUrl("sass", "#CC6699"),
   },
   {
     name: "HTML5",
     color: "#E34F26",
-    bg: "rgba(227, 79, 38, 0.14)",
+    bg: "rgba(227, 79, 38, 0.26)",
     iconUrl: iconUrl("html5", "#E34F26"),
   },
   {
     name: "CSS3",
     color: "#1572B6",
-    bg: "rgba(21, 114, 182, 0.15)",
+    bg: "rgba(21, 114, 182, 0.27)",
     iconUrl: iconUrl("css", "#1572B6"),
   },
   {
     name: "Responsive Web Design",
     color: "#22C55E",
-    bg: "rgba(34, 197, 94, 0.13)",
+    bg: "rgba(34, 197, 94, 0.25)",
     icon: "responsive",
   },
   {
     name: "Frontend Development",
     color: "#F97316",
-    bg: "rgba(249, 115, 22, 0.13)",
+    bg: "rgba(249, 115, 22, 0.25)",
     icon: "frontend",
   },
   {
     name: "Web Applications",
     color: "#A855F7",
-    bg: "rgba(168, 85, 247, 0.14)",
+    bg: "rgba(168, 85, 247, 0.26)",
     icon: "webapp",
   },
   {
     name: "Git",
-    color: "#F05032",
-    bg: "rgba(240, 80, 50, 0.14)",
-    iconUrl: iconUrl("git", "#F05032"),
+    color: "#2563EB",
+    bg: "rgba(37, 99, 235, 0.25)",
+    iconUrl: iconUrl("git", "#2563EB"),
   },
   {
     name: "GitHub",
-    color: "#FFFFFF",
-    bg: "rgba(255, 255, 255, 0.09)",
-    iconUrl: iconUrl("github", "#FFFFFF"),
+    color: "#292524",
+    bg: "rgba(68, 64, 60, 0.16)",
+    iconUrl: iconUrl("github", "#292524"),
   },
   {
     name: "GitHub Actions",
     color: "#2088FF",
-    bg: "rgba(32, 136, 255, 0.14)",
+    bg: "rgba(32, 136, 255, 0.26)",
     iconUrl: iconUrl("githubactions", "#2088FF"),
   },
   {
     name: "CI/CD",
     color: "#14B8A6",
-    bg: "rgba(20, 184, 166, 0.13)",
+    bg: "rgba(20, 184, 166, 0.25)",
     icon: "cicd",
   },
   {
     name: "Figma",
     color: "#F24E1E",
-    bg: "rgba(242, 78, 30, 0.14)",
+    bg: "rgba(242, 78, 30, 0.26)",
     iconUrl: iconUrl("figma", "#F24E1E"),
   },
   {
     name: "JWT",
     color: "#D63AFF",
-    bg: "rgba(214, 58, 255, 0.14)",
+    bg: "rgba(214, 58, 255, 0.26)",
     iconUrl: iconUrl("jsonwebtokens", "#D63AFF"),
   },
   {
     name: "Jira",
     color: "#0052CC",
-    bg: "rgba(0, 82, 204, 0.16)",
+    bg: "rgba(0, 82, 204, 0.28)",
     iconUrl: iconUrl("jira", "#2684FF"),
   },
   {
     name: "Node.js",
     color: "#5FA04E",
-    bg: "rgba(95, 160, 78, 0.15)",
+    bg: "rgba(95, 160, 78, 0.27)",
     iconUrl: iconUrl("nodedotjs", "#5FA04E"),
   },
   {
     name: "Express.js",
-    color: "#FFFFFF",
-    bg: "rgba(255, 255, 255, 0.09)",
-    iconUrl: iconUrl("express", "#FFFFFF"),
+    color: "#292524",
+    bg: "rgba(68, 64, 60, 0.16)",
+    iconUrl: iconUrl("express", "#292524"),
   },
   {
     name: "Redis",
-    color: "#FF4438",
-    bg: "rgba(255, 68, 56, 0.14)",
-    iconUrl: iconUrl("redis", "#FF4438"),
+    color: "#2775C9",
+    bg: "rgba(39, 117, 201, 0.25)",
+    iconUrl: iconUrl("redis", "#2775C9"),
   },
 ];
 
@@ -262,9 +262,9 @@ function ConceptIcon({ type }: { type: NonNullable<Skill["icon"]> }) {
 
 export default function Skills() {
   return (
-    <section id="skills" className="scroll-mt-28 px-6 py-24 text-white">
+    <section id="skills" className="scroll-mt-2 px-6 py-24 text-stone-900">
       <div className="mx-auto max-w-6xl">
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#b90000]">
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-sky-800">
           Skills
         </p>
         <h2 className="text-4xl font-black md:text-5xl">Technology stack</h2>
@@ -274,7 +274,7 @@ export default function Skills() {
             <button
               key={skill.name}
               type="button"
-              className="inline-flex items-center gap-3 rounded-2xl border px-5 py-3 text-base font-bold text-white shadow-[0_18px_40px_rgba(0,0,0,0.25)] backdrop-blur-md transition hover:-translate-y-1"
+              className="inline-flex items-center gap-3 rounded-2xl border px-5 py-3 text-base font-bold text-stone-800 shadow-[0_10px_28px_rgba(52,42,34,0.08)] backdrop-blur-md transition hover:-translate-y-1"
               style={{
                 backgroundColor: skill.bg,
                 borderColor: `${skill.color}80`,
@@ -282,7 +282,7 @@ export default function Skills() {
               }}
             >
               <span
-                className="grid h-8 w-8 place-items-center rounded-xl bg-black/35"
+                className="grid h-8 w-8 place-items-center rounded-xl bg-stone-100"
                 style={{ color: skill.color }}
               >
                 <span className="h-5 w-5 [&>img]:h-full [&>img]:w-full [&>svg]:h-full [&>svg]:w-full">
