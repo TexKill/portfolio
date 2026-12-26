@@ -1,3 +1,5 @@
+import resumePdf from "../assets/my-cv.pdf";
+
 const contacts = [
   {
     label: "Email",
@@ -58,7 +60,7 @@ export default function Contact() {
             </p>
             <h3 className="mt-2 text-2xl font-bold">Need my CV?</h3>
             <a
-              href="/my-cv.pdf"
+              href={resumePdf}
               download="my-cv.pdf"
               className="mt-5 inline-flex rounded-xl border border-sky-800 bg-sky-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-sky-900"
             >
